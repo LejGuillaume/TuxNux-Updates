@@ -1,6 +1,6 @@
 #!/bin/bash
 
-VERSION="1.0.0"
+VERSION="1.0.2"
 
 if [ "${1:-}" = "--version" ]; then
     echo "SECURDEV - TuxNux Update v$VERSION"
@@ -38,7 +38,7 @@ fi
 # Gestion de la progression graphique
 progression() {
     local POURCENTAGE="$1"
-    local MESSAGE="$2"
+    local MESSAGE="v$VERSION - $2"
 
     echo "[PROGRESSION] $POURCENTAGE% - $MESSAGE"
 
@@ -54,7 +54,7 @@ progression() {
     fi
 }
 
-progression 0 "TuxNux Update v$VERSION - Préparation de la maintenance..."
+progression 0 "Préparation de la maintenance..."
 
 # Vérification de la connexion Internet
 echo "[RESEAU] Vérification de la connexion Internet..."
